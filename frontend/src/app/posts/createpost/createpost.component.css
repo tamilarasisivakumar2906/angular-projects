@@ -1,0 +1,50 @@
+/* Center the card */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 72vh;
+  }
+  
+  .card {
+    width: 100%;
+    max-width: 600px;
+    height: 20em;
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Button spacing */
+  button {
+    min-width: 100px;
+  }
+  h5{
+    color: #1DA1F2;
+    font-size: 1.3em;
+    padding-bottom: 10px;
+  }
+ 
+  textarea {
+    resize: none;
+    height: 10em;
+    margin-bottom: 20px;
+  }
+  
+  .text-end {
+    font-size: 0.875rem;
+    color: #6c757d;
+  }
+  
+  .card-body {
+    padding: 2rem;
+  }
+
+  .button {
+    background-color: #1DA1F2;
+  }
+
+  .button:hover {
+    background-color: #168ed9;
+  }
+  

@@ -1,0 +1,85 @@
+
+  h3 {
+    color: #1da1f2;
+  }
+
+  .post-card {
+    border-radius: 12px;
+    border: 1px solid #e1e8ed;
+    background-color: #fff;
+  }
+
+  .post-card:hover {
+    border-color: #1DA1F2;
+  }
+  
+  .action-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px; 
+    font-size: 14px;
+  }
+  
+  .action-buttons span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    color: #6c757d;
+    transition: color 0.2s ease;
+  }
+  
+  .action-buttons span:hover {
+    color: #1da1f2;
+  }
+
+  a {
+    background-color: #1da1f2;
+  }
+  
+  .action-buttons .ms-auto {
+    margin-left: auto;
+    display: flex;
+    gap: 12px;
+  }
+
+  .action-buttons button:hover {
+    color: #1DA1F2;
+  }
+
+  .action-buttons i:hover{
+    color: #1DA1F2;
+  }
+  
+  .cursor-pointer {
+    cursor: pointer;
+  }
+  
+  .myposts{
+    color: #1DA1F2;
+    font-size: 1.5em;
+    font-weight: bold;
+  }
+
+  .post-content {
+    white-space: pre-line;
+    font-size: 15px;
+    line-height: 1.6;
+    padding-bottom: 20px;
+    color: black;
+    width: fit-content;
+  }
+
+  .avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #1DA1F2; 
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    font-size: 18px;
+  }

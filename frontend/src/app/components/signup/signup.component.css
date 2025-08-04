@@ -1,0 +1,55 @@
+
+
+.card {
+  border: none;
+  margin-top: 1.5em;
+  margin-bottom: 1.5em;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.card h4 {
+  font-weight: 700;
+  color: #1da1f2;
+}
+
+label {
+  font-weight: 500;
+  font-size: 0.9em;
+}
+
+.form-control {
+  border-radius: 8px;
+  font-size: 0.9em;
+  color: black;
+}
+
+.btn-primary {
+  background-color: #1da1f2;
+  border-color: #1da1f2;
+  font-weight: 600;
+  border-radius: 25px;
+}
+
+.btn-primary:hover {
+  background-color: #1991da;
+  border-color: #1991da;
+}
+
+.text-danger, .text-success {
+  font-size: 0.9rem;
+}
+
+a {
+  color: #1da1f2;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+p{
+  font-size: 0.85em;
+}
+

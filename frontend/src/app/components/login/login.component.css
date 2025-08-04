@@ -1,0 +1,64 @@
+
+
+.container h4{
+    color: #1DA1F2;
+}
+
+/* Card style */
+.card {
+  border: none;
+  margin-top: 2.5em;
+  margin-bottom: 2.5em;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+label {
+    font-weight: 500;
+    font-size: 0.9em;
+}
+
+/* Heading style */
+.card h4 {
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #1DA1F2; /* Twitter Blue */
+}
+
+.form-control {
+    border-radius: 8px;
+    font-size: 0.9em;
+    color: black;
+  }
+  
+/* Submit button */
+.btn-primary {
+  background-color: #1DA1F2;
+  border-color: #1DA1F2;
+  font-weight: 600;
+  border-radius: 25px;
+}
+
+.btn-primary:hover {
+  background-color: #1DA1F2;
+  border-color: #1DA1F2;
+}
+
+/* Error message */
+.text-danger {
+  font-size: 0.9rem;
+}
+
+/* Signup link */
+a {
+  color: #1DA1F2;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+p{
+    font-size: 0.85em;
+}

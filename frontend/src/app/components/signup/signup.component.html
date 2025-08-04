@@ -1,0 +1,85 @@
+<div class="container d-flex justify-content-center align-items-center">
+    <div class="card p-4 shadow" style="width: 100%; max-width: 450px;">
+      <h4 class="mb-1 text-center">Create an account</h4>
+      <p class="text-muted text-center mb-4">Enter your information to create a Twitter account</p>
+  
+      <form (submit)="onSignup()">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input
+            type="text"
+            class="form-control"
+            id="username"
+            name="username"
+            placeholder="johndoe"
+            [(ngModel)]="SignupData.username"
+            required
+          />
+        </div>
+  
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            class="form-control"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+            [(ngModel)]="SignupData.email"
+            required
+          />
+        </div>
+  
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            class="form-control"
+            id="password"
+            name="password"
+            placeholder="Create a password"
+            [(ngModel)]="SignupData.password"
+            required
+          />
+        </div>
+  
+        <div class="form-group">
+          <label for="confirmpassword">Confirm Password</label>
+          <input
+            type="password"
+            class="form-control"
+            id="confirmpassword"
+            name="confirmpassword"
+            placeholder="Confirm your password"
+            [(ngModel)]="SignupData.confirmPassword"
+            required
+          />
+        </div>
+  
+        <div class="form-group">
+          <label for="telephone">Telephone (optional)</label>
+          <input
+            type="tel"
+            class="form-control"
+            id="telephone"
+            name="telephone"
+            placeholder="Phone number"
+            [(ngModel)]="SignupData.telephone"
+          />
+        </div>
+  
+        <button type="submit" class="btn btn-primary btn-block mt-3" [disabled]="loading">
+         {{ loading ? 'Signing Up..' : 'Sign Up'}} 
+        </button>
+      </form>
+  
+      <p class="d-flex justify-content-center text-success mt-2" *ngIf="successmessage">{{ successmessage }}</p>
+      <p class="d-flex justify-content-center text-danger mt-2" *ngIf="errormessage">{{ errormessage }}</p>
+  
+      <p class="text-center mt-3">
+        Already have an account?
+        <a routerLink="/public/login">Login</a>
+      </p>
+    </div>
+  </div>
+  

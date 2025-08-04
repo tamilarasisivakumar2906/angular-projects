@@ -1,0 +1,40 @@
+<div class="container mt-5">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title mb-3">Create a new post</h5>
+        <form [formGroup]="postForm" (ngSubmit)="onSubmit()">
+          <div class="mb-2">
+            <textarea
+              id="postContent"
+              formControlName="content"
+              class="form-control"
+              rows="3"
+              placeholder="What's happening?"
+              maxlength="{{ maxChars }}"
+              aria-describedby="charCount"
+            ></textarea>
+          </div>
+  
+          <div class="d-flex justify-content-between align-items-center">
+            <small id="charCount" class="text-muted">{{ remainingChars }} characters left</small>
+            <div>
+              <button type="button" class="btn btn-outline-secondary me-2" (click)="onCancel()">Cancel</button>
+              <button type="submit" class="btn button btn-primary">Post</button>
+            </div>
+          </div>
+        </form>
+  
+        <div *ngIf="postForm.get('content')?.touched && postForm.get('content')?.invalid" class="text-danger mt-2">
+            <small *ngIf="postForm.get('content')?.errors?.['required']">Content is required.</small>
+            <small *ngIf="postForm.get('content')?.errors?.['maxlength']">Content cannot exceed {{ maxChars }} characters.</small>
+        </div>
+      </div>
+    </div>
+    <!-- Debug output -->
+  <!-- <div>
+    <p>Form Valid: {{ postForm.valid }}</p>
+    <p>Content: {{ postForm.get('content')?.value }}</p>
+  </div> -->
+  
+</div>
+  

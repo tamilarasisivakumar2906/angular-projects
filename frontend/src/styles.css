@@ -1,0 +1,23 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    background-color: #f5f8fa; 
+  }
+  
+  .footer {
+    background-color: #f8f9fa;
+    padding: 10px;
+    text-align: center;
+    border-top: 1px solid #ccc;
+    position: fixed;
+  }
+
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 90vh;
+  }
+
+  .content {
+    flex: 1;
+  }
